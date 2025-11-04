@@ -1,0 +1,136 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex-grow: 1;
+}
+
+#hero-section {
+    min-height: 80vh; /* Make it taller */
+
+    /* This is the magic */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-text {
+    /* Adds a subtle backdrop to make text more readable */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+/* Optional: Make the quick link buttons a bit bigger */
+#quick-links .btn {
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+}
+/* ... all your previous CSS is above this ... */
+
+#hero-section {
+    min-height: 80vh; 
+
+    /* The background image and overlay */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+    /* Re-adding the centering (which I missed) */
+    /* This is a fallback in case the HTML classes are removed */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    #hero-name {
+    font-family: 'Poppins', sans-serif; /* Use the new font */
+    font-weight: 700
+}}
+/* Footer Social Icons */
+.social-icon {
+    opacity: 0.7;
+    transition: opacity 0.2s ease-in-out;
+}
+
+.social-icon:hover {
+    opacity: 1;
+}
+/* --- About Page Styles --- */
+
+/* Adds a nice margin between academic entries */
+.academic-item {
+    border-left: 3px solid #dee2e6;
+    padding-left: 1.5rem;
+}
+
+/* A custom gradient button for Instagram */
+#instagram-btn {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    border: none;
+}
+#instagram-btn:hover {
+    opacity: 0.9;
+}
+/* --- Projects Page Styles --- */
+
+.project-card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.project-card:hover {
+    transform: translateY(-5px); /* Lifts the card up slightly */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* Adds a soft shadow */
+}
+/* --- Photography Page Styles --- */
+
+/* --- Photography Page Styles (Masonry Layout) --- */
+
+/* --- Photography Page Styles (Dark Mode) --- */
+
+.photography-page {
+    background-color: #000; /* 1. Black background */
+    color: #f8f9fa; /* 2. Light text for the page */
+}
+
+.gallery-grid {
+    column-count: 3; 
+    column-gap: 1rem; 
+}
+
+.gallery-item {
+    /* 3. This is your new "border" color */
+    background-color: #222; 
+    
+    padding: 10px;
+    border-radius: 5px;
+    
+    /* 4. A subtle white shadow for a "glow" effect */
+    box-shadow: 0 2px 8px rgba(255, 255, 255, 0.05);
+    
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    display: inline-block;
+    width: 100%; 
+}
+
+.gallery-item img {
+    border-radius: 3px; 
+}
+
+.gallery-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.08); /* A slightly stronger glow */
+}
+
+/* --- Responsive rules for the columns --- */
+@media (max-width: 992px) {
+    .gallery-grid {
+        column-count: 2;
+    }
+}
+@media (max-width: 768px) {
+    .gallery-grid {
+        column-count: 1;
+    }
+}
